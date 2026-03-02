@@ -1,0 +1,11 @@
+node_modules
+dist
+tmp
+.env
+.env.local
+coverage
+*.js.map
+*.d.ts
+!jest.config.ts
+!tsconfig*.json
+.nx

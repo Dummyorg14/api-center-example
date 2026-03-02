@@ -1,0 +1,25 @@
+{
+  "name": "platform-guards",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/platform-guards/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "rootDir": ".",
+        "outputPath": "dist/libs/platform-guards",
+        "main": "libs/platform-guards/src/index.ts",
+        "tsConfig": "libs/platform-guards/tsconfig.lib.json"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "options": {
+        "lintFilePatterns": ["libs/platform-guards/**/*.ts"]
+      }
+    }
+  },
+  "tags": ["scope:lib", "type:guards"]
+}
